@@ -1,0 +1,19 @@
+body {
+    background-image: url('image/ilucao.jpg');
+    background-size: cover;
+    background-position: center;
+
+}
+
+ul li {
+    color: tomato;
+}
+
+ul .Goiaba {
+    color: greenyellow;
+}
+
+.image img {
+    width: 400px;
+}
+
